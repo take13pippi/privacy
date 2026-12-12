@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECLIPSE WING 3D サポート / Support</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+         line-height: 1.9; color: #2b2d3a; background: #f7f6f2;
+         max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 1.5rem; border-bottom: 3px solid #d9a441; padding-bottom: 8px; }
+  h2 { font-size: 1.1rem; margin-top: 2em; color: #8a5a12; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.4em; }
+  .q { font-weight: bold; margin-top: 1.4em; margin-bottom: 0.2em; }
+  .a { margin-top: 0; }
+  .note { background: #f3ecdc; border-left: 4px solid #d9a441; padding: 12px 16px; margin: 1.4em 0; }
+  a { color: #8a5a12; }
+  footer { margin-top: 3em; border-top: 1px solid #e3dccd; padding-top: 1em;
+           color: #666; font-size: 0.9rem; }
+  nav.langs { font-size: 0.95rem; margin-bottom: 1.5em; }
+  nav.langs a { display: inline-block; margin-right: 1em; }
+  section + section { margin-top: 4em; }
+  .totop { font-size: 0.85rem; margin-top: 1em; }
+  section:lang(en), section:lang(es), section:lang(pt-BR), section:lang(de), section:lang(fr), section:lang(it), section:lang(id) { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  section:lang(ko) { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  section:lang(zh-Hant) { font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+</style>
+</head>
+<body>
+
+<nav class="langs" id="top">
+  <a href="#ja" hreflang="ja">日本語</a>
+  <a href="#en" hreflang="en">English</a>
+  <a href="#ko" hreflang="ko">한국어</a>
+  <a href="#zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  <a href="#es" hreflang="es">Español</a>
+  <a href="#pt-BR" hreflang="pt-BR">Português</a>
+  <a href="#de" hreflang="de">Deutsch</a>
+  <a href="#fr" hreflang="fr">Français</a>
+  <a href="#it" hreflang="it">Italiano</a>
+  <a href="#id" hreflang="id">Bahasa Indonesia</a>
+</nav>
+
+<section id="ja" lang="ja">
+
+<h1>ECLIPSE WING 3D サポート</h1>
+<p>スマホを横に持って遊ぶ 3D のレールシューティングゲーム「ECLIPSE WING 3D」のサポートページです。
+ご不明な点はこのページをご確認のうえ、解決しない場合は下記の連絡先までお問い合わせください。</p>
+
+<h2>遊び方</h2>
+<ul>
+  <li><strong>動かし方</strong> … スマホを横に持って遊びます。自機は止まらずに画面の奥へ飛び続けます。画面のどこでも指でなぞると、指を動かした分だけ自機が上下左右に動きます。弾は自動で撃ち続けます。</li>
+  <li><strong>照準</strong> … 自機の前に出る丸とひし形の印が、弾の飛んでいく先です。印を敵に重ねて撃ちましょう。</li>
+  <li><strong>シールド</strong> … 敵の弾に当たる・敵にぶつかる・地形（岩や壁、柱など）にぶつかると、左上のシールドが1つ減り、少しの間、点滅して当たらなくなります。シールドが0になるとゲームオーバーです（残機はありません）。</li>
+  <li><strong>ボム</strong> … 画面の左下か右下の「BOMB」を押すと、飛んでいる敵の弾を全部消して、前にいる敵に大きなダメージを与えます。少しの間、無敵になります。</li>
+  <li><strong>アイテム</strong> … 敵を倒すとアイテムが出て、手前へ流れてきます。ショットを強くするもの（弾が広がる・太く強くなる・速くなる・仲間が一緒に撃つ・敵を追いかける弾・突き抜けるレーザー）は、種類が違えば重ねて持てて、同じ種類は3段階まで強くなります。ほかに、シールド +2、ボム +1、シールド満タンがあります。近づくとアイテムが自機に寄ってきます。一時停止の画面で、アイテムの説明が見られます。</li>
+  <li><strong>輪</strong> … ステージによっては、くぐれる輪があります。輪をくぐると点数が入り、続けてくぐるとボーナスがつきます。</li>
+  <li><strong>ボスと弱点</strong> … ステージの途中に中ボス、最後にボスが出ます。ボスと中ボスには、光っている弱点（コア）に当てた弾しか効きません。</li>
+  <li><strong>ステージ</strong> … 全部で5ステージです（宇宙から海岸へ降りていき、海と島・川と森・港を抜けて、5 面で敵の本丸に乗り込みます）。ボスを倒すと次のステージが選べるようになり、どの難しさで倒しても、すべての難しさで選べます。</li>
+  <li><strong>難しさ</strong> … イージー（やさしい）・ノーマル（ふつう）・ハード（むずかしい）。シールドと最初のボムの数、敵の弾の数と速さなどが変わります。</li>
+</ul>
+<div class="note">右上のボタンで一時停止できます。ほかのアプリに切り替えたときも自動で止まります。</div>
+
+<h2>よくある質問</h2>
+
+<p class="q">Q. 料金はかかりますか？</p>
+<p class="a">A. 無料です。アプリ内課金はありません。タイトル画面と、ステージのクリア・ALL CLEAR・ゲームオーバーの画面の上に広告が表示されます。遊んでいる最中の画面には広告は出ません。</p>
+
+<p class="q">Q. アカウント登録は必要ですか？</p>
+<p class="a">A. 不要です。インストールしたらすぐに遊べます。</p>
+
+<p class="q">Q. ゲームオーバーになったら、続きから遊べますか？</p>
+<p class="a">A. ゲームオーバーの画面で「CONTINUE」を選び、動画を最後まで見ると、シールドが満タンになってその場から続けられます。何回でも続けられます。
+続けたときは、スコアが0から数え直しになり、ショットの強さが種類ごとに1段階下がります（ボムが最初の数より少ないときは、最初の数まで戻ります）。動画を見ずに「タイトルに もどる」こともできます。</p>
+
+<p class="q">Q. 「CONTINUE」が押せません。</p>
+<p class="a">A. 動画の準備ができていないときは押せません。インターネットにつながっているかを確かめ、少し待ってからもう一度お試しください。</p>
+
+<p class="q">Q. ハイスコアはいつ記録されますか？</p>
+<p class="a">A. 難しさごとに、1回のプレイで稼いだスコアが記録されます。ステージをクリアしたとき・ゲームオーバーのとき・一時停止から「タイトルに もどる」を選んだときに記録されます。</p>
+
+<p class="q">Q. 言葉や音、画質を変えられますか？</p>
+<p class="a">A. タイトルの「せってい」から変えられます。言葉は「スマホに あわせる」・English・にほんご・한국어・繁體中文・Español・Português・Deutsch・Français・Italiano・Bahasa Indonesia の 10 種類から選べます。BGM・効果音・振動も、それぞれオン・オフできます。画質は「がしつ」で「きれい」と「かるい」から選べます（「かるい」にすると、3D の絵の細かさを下げ、影をなくして描きます）。</p>
+
+<p class="q">Q. 途中でアプリを閉じても大丈夫ですか？</p>
+<p class="a">A. ハイスコア・選べるステージ・設定は保存されます。遊んでいる途中の面の続きは保存されないので、また始めるとステージの最初からになります。</p>
+
+<p class="q">Q. 記録はどこに保存されますか？ 機種変更したら引き継げますか？</p>
+<p class="a">A. 記録はお使いの端末の中にだけ保存され、開発者には送信されません。
+アプリを削除すると記録も消えます。機種変更のときは、端末のバックアップやデータ移行の機能で引き継がれることがあります。
+詳しくは<a href="eclipsewing3d-privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<p class="q">Q. 広告のトラッキングを止めたいです。</p>
+<p class="a">A. iPhone では「設定」→「プライバシーとセキュリティ」→「トラッキング」で、いつでも変えられます。許可しなくても、すべての機能を使えます。Android では端末の「設定」の広告の項目から変えられます（項目の名前は端末によって異なります）。
+ヨーロッパ（EEA・英国・スイス）では、広告の前に Google の同意画面が出ます。選んだ内容は、アプリの「せってい」の「プライバシーの せってい」から、いつでも選び直せます。</p>
+
+<h2>お問い合わせ</h2>
+<p>不具合のご報告やご意見は、次のメールアドレスまでお送りください。お使いの機種と OS のバージョンを添えていただけると助かります。<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / 開発者: take9pippi<br>
+最終更新: 2026年12月12日
+</footer>
+<p class="totop"><a href="#top">↑ ことばを えらぶ / Languages</a></p>
+
+</section>
+
+<section id="en" lang="en">
+
+<h1>ECLIPSE WING 3D Support</h1>
+<p>This is the support page for ECLIPSE WING 3D, a 3D rail shooting game you play with your phone held sideways.
+Please check this page first. If it does not answer your question, contact us at the address below.</p>
+
+<h2>How to play</h2>
+<ul>
+  <li><strong>Moving</strong> … Hold your phone sideways. Your ship keeps flying forward into the screen without stopping. Drag anywhere on the screen, and your ship moves up, down, left and right as far as your finger moves. Your ship fires automatically.</li>
+  <li><strong>Sights</strong> … The circle and diamond marks in front of your ship show where your shots go. Line them up with enemies.</li>
+  <li><strong>Shield</strong> … If you are hit by an enemy bullet, run into an enemy or hit the terrain (rocks, walls, pillars and so on), your shield at the top left goes down by one, and you blink and cannot be hit for a short time. When your shield reaches 0, the game is over (there are no extra lives).</li>
+  <li><strong>Bomb</strong> … Tap "BOMB" at the bottom left or bottom right to clear every enemy bullet in the air and deal heavy damage to the enemies ahead. You cannot be hit for a short time.</li>
+  <li><strong>Items</strong> … Enemies drop items that float toward you. Shot upgrades (wider shots, thicker and stronger shots, faster shots, helpers that shoot with you, shots that chase enemies and a piercing laser) stack when they are different types, and each type powers up to level 3. There are also Shield +2, Bomb +1 and Full shield. Items come to your ship when you get close. You can see what each item does on the pause screen.</li>
+  <li><strong>Rings</strong> … Some stages have rings to fly through. Each ring earns points, and flying through rings in a row earns a bonus.</li>
+  <li><strong>Bosses and weak points</strong> … A mid-boss appears partway through each stage, and a boss at the end. Bosses and mid-bosses only take damage when you hit their glowing weak point (core).</li>
+  <li><strong>Stages</strong> … There are 5 stages (you descend from space to the coast, fly over sea and islands, a river and forest, and a harbor, and in stage 5 you storm the enemy stronghold). Beating a boss unlocks the next stage on every difficulty, whichever difficulty you beat it on.</li>
+  <li><strong>Difficulty</strong> … EASY (for beginners), NORMAL (standard) and HARD (for experts). Your shield, how many bombs you start with, and the number and speed of enemy bullets change, among other things.</li>
+</ul>
+<div class="note">Tap the button at the top right to pause. The game also pauses by itself when you switch to another app.</div>
+
+<h2>FAQ</h2>
+
+<p class="q">Q. Does it cost anything?</p>
+<p class="a">A. It is free. There are no in-app purchases. Ads are shown at the top of the title screen and of the stage clear, ALL CLEAR and game over screens. No ads appear while you are playing.</p>
+
+<p class="q">Q. Do I need an account?</p>
+<p class="a">A. No. You can play right after installing.</p>
+
+<p class="q">Q. Can I keep playing after a game over?</p>
+<p class="a">A. On the game over screen, choose "CONTINUE" and watch a video to the end to fully restore your shield and carry on from where you were. You can continue as many times as you like.
+When you continue, your score starts again from 0 and each shot upgrade drops one level (if you have fewer bombs than at the start, you get back up to the starting number). You can also choose "Back to title" without watching.</p>
+
+<p class="q">Q. I can't tap "CONTINUE".</p>
+<p class="a">A. It cannot be tapped while the video is not ready. Check that you are connected to the internet, wait a moment and try again.</p>
+
+<p class="q">Q. When is my high score saved?</p>
+<p class="a">A. The score you earn in one play is saved for each difficulty: when you clear a stage, when the game is over, and when you choose "Back to title" from the pause menu.</p>
+
+<p class="q">Q. Can I change the language, sound or graphics?</p>
+<p class="a">A. Yes, from "Settings" on the title screen. Choose the language from Same as device and 10 languages: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano and Bahasa Indonesia. You can also turn music, sound effects and vibration on or off, and set the graphics quality to high or light (light draws the 3D scenes in less detail and without shadows).</p>
+
+<p class="q">Q. Is it OK to close the app in the middle of a game?</p>
+<p class="a">A. Your high scores, unlocked stages and settings are saved. The game in progress is not saved, so you start again from the beginning of the stage.</p>
+
+<p class="q">Q. Where is my data saved? Can I move it to a new phone?</p>
+<p class="a">A. Your data is saved only on your device and is not sent to the developer.
+If you uninstall the App, your data is deleted. When you change phones, it may be moved by your device's backup or data transfer feature.
+For details, see the <a href="eclipsewing3d-privacy.html#en">Privacy Policy</a>.</p>
+
+<p class="q">Q. I want to stop ad tracking.</p>
+<p class="a">A. On iPhone, you can change it at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. You can use every feature without allowing it. On Android, change it in the ads item in your device's Settings (the name varies by device).
+In Europe (EEA, UK and Switzerland), Google's consent screen appears before ads. You can change your choice at any time from "Privacy options" in the App's Settings.</p>
+
+<h2>Contact</h2>
+<p>To report a problem or send feedback, please email the address below. It helps if you include your device model and OS version.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Developer: take9pippi<br>
+Last updated: December 12, 2026
+</footer>
+<p class="totop"><a href="#top">↑ Languages</a></p>
+
+</section>
+
+<section id="ko" lang="ko">
+
+<h1>ECLIPSE WING 3D 지원</h1>
+<p>스마트폰을 가로로 들고 즐기는 3D 레일 슈팅 게임 "ECLIPSE WING 3D"의 지원 페이지입니다.
+궁금한 점은 먼저 이 페이지를 확인해 주시고, 해결되지 않으면 아래 연락처로 문의해 주세요.</p>
+
+<h2>플레이 방법</h2>
+<ul>
+  <li><strong>움직이기</strong> … 스마트폰을 가로로 들고 플레이합니다. 기체는 멈추지 않고 화면 안쪽으로 계속 날아갑니다. 화면 어디든 손가락으로 문지르면, 손가락을 움직인 만큼 기체가 위아래 좌우로 움직입니다. 탄은 자동으로 계속 쏩니다.</li>
+  <li><strong>조준</strong> … 기체 앞에 나오는 동그라미와 마름모 표시가 탄이 날아가는 곳입니다. 표시를 적에게 맞춰 쏘세요.</li>
+  <li><strong>실드</strong> … 적의 탄에 맞거나, 적과 부딪히거나, 지형(바위·벽·기둥 등)에 부딪히면 왼쪽 위의 실드가 1칸 줄고, 잠시 깜빡이며 맞지 않게 됩니다. 실드가 0이 되면 게임 오버입니다(잔기는 없습니다).</li>
+  <li><strong>폭탄</strong> … 화면 왼쪽 아래나 오른쪽 아래의 "BOMB"를 누르면 날아다니는 적의 탄을 모두 지우고 앞에 있는 적에게 큰 피해를 줍니다. 잠시 무적이 됩니다.</li>
+  <li><strong>아이템</strong> … 적을 쓰러뜨리면 아이템이 나와 이쪽으로 흘러옵니다. 샷을 강하게 하는 것(탄이 퍼진다·탄이 굵고 강해진다·탄이 빨라진다·동료가 함께 쏜다·적을 쫓는 탄·관통 레이저)은 종류가 다르면 겹쳐서 가질 수 있고, 같은 종류는 3단계까지 강해집니다. 그 밖에 실드 +2, 폭탄 +1, 실드 가득이 있습니다. 가까이 가면 아이템이 기체 쪽으로 모여듭니다. 일시 정지 화면에서 아이템 설명을 볼 수 있습니다.</li>
+  <li><strong>링</strong> … 스테이지에 따라 통과할 수 있는 링이 있습니다. 링을 통과하면 점수가 들어오고, 연속으로 통과하면 보너스가 붙습니다.</li>
+  <li><strong>보스와 약점</strong> … 스테이지 중간에 중간 보스, 마지막에 보스가 나옵니다. 보스와 중간 보스에게는 빛나는 약점(코어)에 맞힌 탄만 통합니다.</li>
+  <li><strong>스테이지</strong> … 모두 5스테이지입니다(우주에서 해안으로 내려가, 바다와 섬·강과 숲·항구를 지나 5스테이지에서 적의 본거지로 쳐들어갑니다). 보스를 쓰러뜨리면 다음 스테이지를 고를 수 있게 되며, 어느 난이도로 쓰러뜨려도 모든 난이도에서 고를 수 있습니다.</li>
+  <li><strong>난이도</strong> … 이지(쉬움)·노멀(보통)·하드(어려움). 실드와 처음 가진 폭탄의 수, 적 탄의 수와 속도 등이 달라집니다.</li>
+</ul>
+<div class="note">오른쪽 위 버튼으로 일시 정지할 수 있습니다. 다른 앱으로 바꿨을 때도 자동으로 멈춥니다.</div>
+
+<h2>자주 묻는 질문</h2>
+
+<p class="q">Q. 요금이 드나요?</p>
+<p class="a">A. 무료입니다. 앱 내 결제는 없습니다. 타이틀 화면과 스테이지 클리어·ALL CLEAR·게임 오버 화면 위쪽에 광고가 표시됩니다. 플레이하는 도중의 화면에는 광고가 나오지 않습니다.</p>
+
+<p class="q">Q. 계정 등록이 필요한가요?</p>
+<p class="a">A. 필요 없습니다. 설치하면 바로 플레이할 수 있습니다.</p>
+
+<p class="q">Q. 게임 오버가 되면 이어서 할 수 있나요?</p>
+<p class="a">A. 게임 오버 화면에서 "CONTINUE"를 고르고 영상을 끝까지 보면 실드가 가득 차서 그 자리에서 이어서 할 수 있습니다. 몇 번이든 이어서 할 수 있습니다.
+이어서 하면 점수는 0부터 다시 세고, 샷의 세기가 종류마다 1단계씩 내려갑니다(폭탄이 처음 개수보다 적으면 처음 개수로 돌아옵니다). 영상을 보지 않고 "타이틀로 돌아가기"를 고를 수도 있습니다.</p>
+
+<p class="q">Q. "CONTINUE"를 누를 수 없습니다.</p>
+<p class="a">A. 영상이 준비되지 않았을 때는 누를 수 없습니다. 인터넷에 연결되어 있는지 확인하고, 잠시 후 다시 시도해 주세요.</p>
+
+<p class="q">Q. 최고 점수는 언제 기록되나요?</p>
+<p class="a">A. 난이도별로 한 번의 플레이에서 얻은 점수가 기록됩니다. 스테이지를 클리어했을 때, 게임 오버일 때, 일시 정지에서 "타이틀로 돌아가기"를 골랐을 때 기록됩니다.</p>
+
+<p class="q">Q. 언어나 소리, 화질을 바꿀 수 있나요?</p>
+<p class="a">A. 타이틀의 "설정"에서 바꿀 수 있습니다. 언어는 "기기 언어 따르기"와 English・にほんご・한국어・繁體中文・Español・Português・Deutsch・Français・Italiano・Bahasa Indonesia의 10가지 언어 중에서 고를 수 있습니다. 배경 음악·효과음·진동도 각각 켜고 끌 수 있습니다. 화질은 두 가지 중에서 고를 수 있습니다(가벼운 쪽을 고르면 3D 그림을 덜 세밀하게, 그림자 없이 그립니다).</p>
+
+<p class="q">Q. 도중에 앱을 닫아도 괜찮나요?</p>
+<p class="a">A. 최고 점수, 고를 수 있는 스테이지, 설정은 저장됩니다. 플레이 중인 스테이지의 진행은 저장되지 않으므로, 다시 시작하면 스테이지 처음부터입니다.</p>
+
+<p class="q">Q. 기록은 어디에 저장되나요? 기기를 바꾸면 옮길 수 있나요?</p>
+<p class="a">A. 기록은 이용자의 기기 안에만 저장되며 개발자에게 보내지지 않습니다.
+앱을 삭제하면 기록도 지워집니다. 기기를 바꿀 때는 기기의 백업이나 데이터 이전 기능으로 옮겨질 수 있습니다.
+자세한 내용은 <a href="eclipsewing3d-privacy.html#ko">개인정보 처리방침</a>을 확인해 주세요.</p>
+
+<p class="q">Q. 광고 추적을 끄고 싶습니다.</p>
+<p class="a">A. iPhone에서는 "설정" → "개인정보 보호 및 보안" → "추적"에서 언제든 바꿀 수 있습니다. 허용하지 않아도 모든 기능을 사용할 수 있습니다. Android에서는 기기 "설정"의 광고 항목에서 바꿀 수 있습니다(항목 이름은 기기에 따라 다릅니다).
+유럽(EEA·영국·스위스)에서는 광고 전에 Google의 동의 화면이 나옵니다. 고른 내용은 앱 "설정"의 "개인정보 설정"에서 언제든 다시 고를 수 있습니다.</p>
+
+<h2>문의</h2>
+<p>오류 신고나 의견은 아래 이메일 주소로 보내 주세요. 사용하시는 기기와 OS 버전을 함께 적어 주시면 도움이 됩니다.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / 개발자: take9pippi<br>
+최종 수정: 2026년 12월 12일
+</footer>
+<p class="totop"><a href="#top">↑ 언어 선택 / Languages</a></p>
+
+</section>
+
+<section id="zh-Hant" lang="zh-Hant">
+
+<h1>ECLIPSE WING 3D 支援</h1>
+<p>這是橫向拿著手機遊玩的 3D 軌道射擊遊戲「ECLIPSE WING 3D」的支援頁面。
+有疑問時請先查看本頁，若仍無法解決，請透過下方的聯絡方式與我們聯繫。</p>
+
+<h2>玩法</h2>
+<ul>
+  <li><strong>移動</strong> … 橫向拿著手機遊玩。戰機會不停地飛向畫面深處。在畫面任何地方用手指滑動，戰機就會跟著手指移動的距離上下左右移動。戰機會自動持續射擊。</li>
+  <li><strong>準星</strong> … 戰機前方的圓形和菱形記號，就是子彈飛去的地方。把記號對準敵人射擊吧。</li>
+  <li><strong>護盾</strong> … 被敵人的子彈打中、撞到敵人或撞到地形（岩石、牆壁、柱子等）時，左上的護盾會少 1 格，並閃爍一段時間不會被擊中。護盾變成 0 就是遊戲結束（沒有殘機）。</li>
+  <li><strong>炸彈</strong> … 按畫面左下或右下的「BOMB」，會消除正在飛的所有敵人子彈，並對前方的敵人造成大量傷害。會有一段時間無敵。</li>
+  <li><strong>道具</strong> … 打倒敵人會出現道具，朝自己這邊飄過來。強化射擊的道具（子彈擴散・子彈變粗變強・子彈變快・僚機一起射擊・追蹤敵人的子彈・貫穿雷射）種類不同就能同時持有，同一種最多強化到 3 級。另外還有護盾 +2、炸彈 +1、護盾全滿。靠近時道具會自動飛向戰機。在暫停畫面可以看到道具的說明。</li>
+  <li><strong>圓環</strong> … 有些關卡有可以穿過的圓環。穿過圓環就能得分，連續穿過還有加分。</li>
+  <li><strong>頭目與弱點</strong> … 關卡途中會出現中頭目，最後會出現頭目。對頭目和中頭目，只有打中發光的弱點（核心）的子彈才有效。</li>
+  <li><strong>關卡</strong> … 共 5 關（從太空降到海岸，飛越海與島、河川與森林、港口，第 5 關要攻進敵人的大本營）。打倒頭目後就能選擇下一關，不論用哪種難度打倒，所有難度都能選。</li>
+  <li><strong>難度</strong> … 簡單（適合新手）・普通（標準難度）・困難（高手挑戰）。護盾和一開始的炸彈數量、敵人子彈的數量與速度等會不同。</li>
+</ul>
+<div class="note">按右上的按鈕可以暫停。切換到其他 App 時也會自動暫停。</div>
+
+<h2>常見問題</h2>
+
+<p class="q">Q. 需要付費嗎？</p>
+<p class="a">A. 免費。沒有 App 內購買。標題畫面，以及過關、ALL CLEAR、遊戲結束畫面的上方會顯示廣告。遊玩中的畫面不會出現廣告。</p>
+
+<p class="q">Q. 需要註冊帳號嗎？</p>
+<p class="a">A. 不需要。安裝後馬上就能玩。</p>
+
+<p class="q">Q. 遊戲結束後可以接著玩嗎？</p>
+<p class="a">A. 在遊戲結束畫面選擇「CONTINUE」並把影片看到最後，護盾就會全滿，從原地繼續。可以不限次數繼續。
+繼續時，分數會重新從 0 開始計算，各種射擊強化各降 1 級（炸彈比一開始的數量少時，會補回一開始的數量）。也可以不看影片，選擇「回到標題畫面」。</p>
+
+<p class="q">Q. 「CONTINUE」按不下去。</p>
+<p class="a">A. 影片還沒準備好時無法按下。請確認已連上網路，稍等一下再試一次。</p>
+
+<p class="q">Q. 最高分什麼時候會記錄？</p>
+<p class="a">A. 每種難度會記錄一次遊玩中得到的分數。過關時、遊戲結束時，以及從暫停選單選擇「回到標題畫面」時都會記錄。</p>
+
+<p class="q">Q. 可以變更語言、聲音或畫質嗎？</p>
+<p class="a">A. 可以在標題畫面的「設定」中變更。語言可從「使用裝置語言」與 English・にほんご・한국어・繁體中文・Español・Português・Deutsch・Français・Italiano・Bahasa Indonesia 共 10 種語言中選擇。背景音樂、音效、震動也都可以分別開關。畫質也可以從兩種中選擇（選較輕的那一種時，3D 畫面會降低精細度，並且不畫陰影）。</p>
+
+<p class="q">Q. 玩到一半關掉 App 沒關係嗎？</p>
+<p class="a">A. 最高分、可選擇的關卡和設定都會保存。正在遊玩的關卡進度不會保存，再次開始時會從該關卡的開頭開始。</p>
+
+<p class="q">Q. 紀錄存在哪裡？換手機可以轉移嗎？</p>
+<p class="a">A. 紀錄只會儲存在您的裝置中，不會傳送給開發者。
+刪除 App 後紀錄也會一併刪除。換手機時，可能會透過裝置的備份或資料轉移功能轉移過去。
+詳情請參閱<a href="eclipsewing3d-privacy.html#zh-Hant">隱私權政策</a>。</p>
+
+<p class="q">Q. 想關閉廣告追蹤。</p>
+<p class="a">A. iPhone 可以隨時在「設定」→「隱私權與安全性」→「追蹤」中變更。即使不允許，也能使用所有功能。Android 可以在裝置「設定」的廣告項目中變更（項目名稱依裝置而異）。
+在歐洲（EEA・英國・瑞士），顯示廣告前會出現 Google 的同意畫面。您的選擇可以隨時在 App「設定」的「隱私權選項」中重新選擇。</p>
+
+<h2>聯絡我們</h2>
+<p>回報問題或提供意見，請寄信到下列電子郵件地址。若能附上您使用的機型和作業系統版本，會很有幫助。<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D／開發者：take9pippi<br>
+最後更新：2026年12月12日
+</footer>
+<p class="totop"><a href="#top">↑ 選擇語言／Languages</a></p>
+
+</section>
+
+<section id="es" lang="es">
+
+<h1>Ayuda de ECLIPSE WING 3D</h1>
+<p>Esta es la página de ayuda de ECLIPSE WING 3D, un juego de naves en 3D sobre raíles que se juega con el teléfono en horizontal.
+Mira primero esta página. Si no resuelve tu duda, escríbenos a la dirección de abajo.</p>
+
+<h2>Cómo jugar</h2>
+<ul>
+  <li><strong>Moverte</strong> … Juega con el teléfono en horizontal. Tu nave vuela sin parar hacia el fondo de la pantalla. Desliza el dedo por cualquier parte de la pantalla y tu nave se mueve hacia arriba, hacia abajo, a la izquierda y a la derecha lo mismo que tu dedo. Tu nave dispara sola todo el tiempo.</li>
+  <li><strong>Mira</strong> … Las marcas de círculo y rombo delante de tu nave muestran adónde van tus disparos. Ponlas sobre los enemigos.</li>
+  <li><strong>Escudo</strong> … Si te da una bala enemiga, chocas con un enemigo o chocas con el terreno (rocas, paredes, columnas, etc.), tu escudo de arriba a la izquierda baja uno, y tu nave parpadea y durante un momento no te pueden dar. Cuando el escudo llega a 0, termina la partida (no hay vidas extra).</li>
+  <li><strong>Bomba</strong> … Toca “BOMB” abajo a la izquierda o abajo a la derecha para borrar todas las balas enemigas que están volando y hacer mucho daño a los enemigos que tienes delante. Durante un momento no te pueden dar.</li>
+  <li><strong>Objetos</strong> … Al vencer enemigos aparecen objetos que vienen flotando hacia ti. Las mejoras de disparo (disparos más amplios, disparos más gruesos y fuertes, disparos más rápidos, ayudantes que disparan contigo, disparos que persiguen y láser perforante) se acumulan si son de tipos distintos, y cada tipo se potencia hasta el grado 3. También hay Escudo +2, Bomba +1 y Escudo al máximo. Cuando te acercas, los objetos van solos hacia tu nave. En la pantalla de pausa puedes ver qué hace cada objeto.</li>
+  <li><strong>Anillos</strong> … En algunos niveles hay anillos para atravesar. Cada anillo da puntos, y si atraviesas varios seguidos ganas un bono.</li>
+  <li><strong>Jefes y puntos débiles</strong> … A mitad de cada nivel aparece un subjefe, y al final, un jefe. A los jefes y subjefes solo les hacen daño los disparos que dan en su punto débil brillante (el núcleo).</li>
+  <li><strong>Niveles</strong> … Hay 5 niveles (bajas del espacio hasta la costa, cruzas el mar y las islas, un río y un bosque, y un puerto, y en el nivel 5 asaltas la fortaleza enemiga). Al vencer a un jefe se desbloquea el siguiente nivel en todas las dificultades, sin importar en cuál lo venciste.</li>
+  <li><strong>Dificultad</strong> … FÁCIL (para principiantes), NORMAL (estándar) y DIFÍCIL (para expertos). Cambian, entre otras cosas, tu escudo, cuántas bombas tienes al empezar, y el número y la velocidad de las balas enemigas.</li>
+</ul>
+<div class="note">Toca el botón de arriba a la derecha para hacer una pausa. El juego también se pausa solo cuando cambias a otra app.</div>
+
+<h2>Preguntas frecuentes</h2>
+
+<p class="q">P. ¿Cuesta dinero?</p>
+<p class="a">R. Es gratis. No hay compras dentro de la app. Se muestran anuncios en la parte de arriba del menú principal y de las pantallas de nivel superado, ALL CLEAR y GAME OVER. Mientras juegas no aparece ningún anuncio.</p>
+
+<p class="q">P. ¿Necesito una cuenta?</p>
+<p class="a">R. No. Puedes jugar en cuanto la instalas.</p>
+
+<p class="q">P. ¿Puedo seguir jugando después de un GAME OVER?</p>
+<p class="a">R. En la pantalla de GAME OVER, elige “CONTINUE” y mira un video hasta el final para recargar tu escudo al máximo y seguir desde donde estabas. Puedes continuar todas las veces que quieras.
+Al continuar, tu puntuación vuelve a empezar desde 0 y cada mejora de disparo baja un grado (si tienes menos bombas que al empezar, vuelves a tener las del principio). También puedes elegir “Volver al menú” sin ver el video.</p>
+
+<p class="q">P. No puedo tocar “CONTINUE”.</p>
+<p class="a">R. No se puede tocar mientras el video no está listo. Revisa que tengas conexión a internet, espera un momento y vuelve a intentarlo.</p>
+
+<p class="q">P. ¿Cuándo se guarda mi puntuación máxima?</p>
+<p class="a">R. Se guarda la puntuación que consigues en una partida, para cada dificultad: cuando superas un nivel, cuando termina la partida y cuando eliges “Volver al menú” en el menú de pausa.</p>
+
+<p class="q">P. ¿Puedo cambiar el idioma, el sonido o los gráficos?</p>
+<p class="a">R. Sí, desde “Ajustes” en el menú principal. Puedes elegir el idioma entre “Igual que el dispositivo” y 10 idiomas: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano y Bahasa Indonesia. También puedes activar o desactivar la música, los efectos de sonido y la vibración, y elegir entre dos niveles de calidad gráfica (el ligero dibuja las escenas en 3D con menos detalle y sin sombras).</p>
+
+<p class="q">P. ¿Puedo cerrar la app a mitad de una partida?</p>
+<p class="a">R. Tus puntuaciones máximas, los niveles desbloqueados y los ajustes se guardan. La partida en curso no se guarda, así que vuelves a empezar desde el principio del nivel.</p>
+
+<p class="q">P. ¿Dónde se guardan mis datos? ¿Puedo pasarlos a un teléfono nuevo?</p>
+<p class="a">R. Tus datos se guardan solo en tu dispositivo y no se envían al desarrollador.
+Si borras la app, tus datos también se borran. Cuando cambies de teléfono, puede que se pasen con la copia de seguridad o la transferencia de datos de tu dispositivo.
+Para más detalles, mira la <a href="eclipsewing3d-privacy.html#es">Política de privacidad</a>.</p>
+
+<p class="q">P. Quiero desactivar el rastreo de anuncios.</p>
+<p class="a">R. En el iPhone puedes cambiarlo cuando quieras en Ajustes &gt; Privacidad y seguridad &gt; Rastreo. Puedes usar todas las funciones aunque no lo permitas. En Android, cámbialo desde la opción de anuncios en los Ajustes de tu dispositivo (el nombre de la opción cambia según el dispositivo).
+En Europa (EEE, Reino Unido y Suiza), la pantalla de consentimiento de Google aparece antes de los anuncios. Puedes cambiar tu elección cuando quieras desde “Opciones de privacidad” en los “Ajustes” de la app.</p>
+
+<h2>Contacto</h2>
+<p>Para avisar de un problema o darnos tu opinión, escribe a la dirección de abajo. Nos ayuda mucho si nos dices el modelo de tu dispositivo y la versión del sistema.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Desarrollador: take9pippi<br>
+Última actualización: 12 de diciembre de 2026
+</footer>
+<p class="totop"><a href="#top">↑ Elegir idioma / Languages</a></p>
+
+</section>
+
+<section id="pt-BR" lang="pt-BR">
+
+<h1>Suporte do ECLIPSE WING 3D</h1>
+<p>Esta é a página de suporte do ECLIPSE WING 3D, um jogo de nave em 3D sobre trilhos que se joga com o celular na horizontal.
+Veja esta página primeiro. Se ela não responder sua dúvida, fale com a gente pelo endereço abaixo.</p>
+
+<h2>Como jogar</h2>
+<ul>
+  <li><strong>Mover</strong> … Jogue com o celular na horizontal. Sua nave voa sem parar para o fundo da tela. Deslize o dedo em qualquer lugar da tela, e sua nave se move para cima, para baixo e para os lados o mesmo tanto que o dedo. A nave atira sozinha o tempo todo.</li>
+  <li><strong>Mira</strong> … As marcas de círculo e losango na frente da sua nave mostram para onde vão os tiros. Coloque-as sobre os inimigos.</li>
+  <li><strong>Escudo</strong> … Se você for atingido por uma bala inimiga, bater em um inimigo ou bater no terreno (rochas, paredes, colunas etc.), seu escudo no canto superior esquerdo cai um, e a nave pisca e, por um instante, não pode ser atingida. Quando o escudo chega a 0, é game over (não há vidas extras).</li>
+  <li><strong>Bomba</strong> … Toque em "BOMB" no canto inferior esquerdo ou direito para apagar todas as balas inimigas que estão voando e causar muito dano aos inimigos à sua frente. Por um instante, você não pode ser atingido.</li>
+  <li><strong>Itens</strong> … Os inimigos derrotados deixam itens que vêm flutuando até você. As melhorias de tiro (tiros mais abertos, tiros mais grossos e fortes, tiros mais rápidos, ajudantes que atiram com você, tiros que perseguem e laser perfurante) se acumulam quando são de tipos diferentes, e cada tipo vai até o nível 3. Também há Escudo +2, Bomba +1 e Escudo cheio. Quando você chega perto, os itens vão sozinhos até a nave. Na tela de pausa, você pode ver o que cada item faz.</li>
+  <li><strong>Anéis</strong> … Algumas fases têm anéis para atravessar. Cada anel dá pontos, e atravessar vários seguidos dá um bônus.</li>
+  <li><strong>Chefes e pontos fracos</strong> … No meio de cada fase aparece um subchefe, e no fim, um chefe. Chefes e subchefes só levam dano dos tiros que acertam o ponto fraco brilhante (o núcleo).</li>
+  <li><strong>Fases</strong> … São 5 fases (você desce do espaço até o litoral, passa pelo mar e pelas ilhas, por um rio e uma floresta e por um porto, e na fase 5 invade a fortaleza inimiga). Ao vencer um chefe, a próxima fase é liberada em todas as dificuldades, não importa em qual você venceu.</li>
+  <li><strong>Dificuldade</strong> … FÁCIL (para iniciantes), NORMAL (padrão) e DIFÍCIL (para experientes). Mudam, entre outras coisas, o escudo, com quantas bombas você começa, e a quantidade e a velocidade das balas inimigas.</li>
+</ul>
+<div class="note">Toque no botão no canto superior direito para pausar. O jogo também pausa sozinho quando você muda para outro app.</div>
+
+<h2>Perguntas frequentes</h2>
+
+<p class="q">P. É pago?</p>
+<p class="a">R. Não, é grátis. Não há compras no app. Anúncios aparecem no topo do menu principal e das telas de fase concluída, ALL CLEAR e GAME OVER. Nenhum anúncio aparece enquanto você joga.</p>
+
+<p class="q">P. Preciso de uma conta?</p>
+<p class="a">R. Não. Você pode jogar logo depois de instalar.</p>
+
+<p class="q">P. Posso continuar jogando depois do GAME OVER?</p>
+<p class="a">R. Na tela de GAME OVER, escolha "CONTINUE" e assista a um vídeo até o fim para encher seu escudo e continuar de onde estava. Você pode continuar quantas vezes quiser.
+Quando você continua, sua pontuação recomeça do zero e cada melhoria de tiro cai um nível (se você tiver menos bombas do que no início, elas voltam ao número inicial). Você também pode escolher "Voltar ao menu" sem assistir.</p>
+
+<p class="q">P. Não consigo tocar em "CONTINUE".</p>
+<p class="a">R. Não dá para tocar enquanto o vídeo não está pronto. Veja se você está conectado à internet, espere um pouco e tente de novo.</p>
+
+<p class="q">P. Quando meu recorde é salvo?</p>
+<p class="a">R. A pontuação que você faz em uma partida é salva para cada dificuldade: quando você passa de uma fase, quando a partida termina e quando você escolhe "Voltar ao menu" no menu de pausa.</p>
+
+<p class="q">P. Posso mudar o idioma, o som ou os gráficos?</p>
+<p class="a">R. Sim, em "Ajustes" no menu principal. Escolha o idioma entre "Idioma do aparelho" e 10 idiomas: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano e Bahasa Indonesia. Você também pode ligar ou desligar a música, os efeitos sonoros e a vibração, e escolher entre dois níveis de qualidade gráfica (o leve desenha as cenas em 3D com menos detalhes e sem sombras).</p>
+
+<p class="q">P. Posso fechar o app no meio de uma partida?</p>
+<p class="a">R. Seus recordes, as fases liberadas e os ajustes ficam salvos. A partida em andamento não é salva, então você recomeça do início da fase.</p>
+
+<p class="q">P. Onde meus dados ficam salvos? Posso passá-los para um celular novo?</p>
+<p class="a">R. Seus dados ficam salvos só no seu aparelho e não são enviados ao desenvolvedor.
+Se você apagar o app, seus dados também são apagados. Quando você trocar de celular, eles podem ser levados pelo recurso de backup ou de transferência de dados do seu aparelho.
+Para mais detalhes, veja a <a href="eclipsewing3d-privacy.html#pt-BR">Política de Privacidade</a>.</p>
+
+<p class="q">P. Quero parar o rastreamento de anúncios.</p>
+<p class="a">R. No iPhone, você pode mudar isso quando quiser em Ajustes &gt; Privacidade e Segurança &gt; Rastreamento. Você pode usar todos os recursos mesmo sem permitir. No Android, mude pelo item de anúncios nas Configurações do seu aparelho (o nome do item muda de aparelho para aparelho).
+Na Europa (EEE, Reino Unido e Suíça), a tela de consentimento do Google aparece antes dos anúncios. Você pode mudar sua escolha quando quiser pelo item "Opções de privacidade" nos "Ajustes" do app.</p>
+
+<h2>Contato</h2>
+<p>Para avisar sobre um problema ou mandar sua opinião, envie um e-mail para o endereço abaixo. Ajuda muito se você contar o modelo do seu aparelho e a versão do sistema.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Desenvolvedor: take9pippi<br>
+Última atualização: 12 de dezembro de 2026
+</footer>
+<p class="totop"><a href="#top">↑ Escolher idioma / Languages</a></p>
+
+</section>
+
+<section id="de" lang="de">
+
+<h1>Hilfe zu ECLIPSE WING 3D</h1>
+<p>Das ist die Hilfeseite für ECLIPSE WING 3D, ein 3D-Rail-Shooter, den du mit quer gehaltenem Handy spielst.
+Schau bitte zuerst hier nach. Wenn deine Frage damit nicht beantwortet ist, schreib uns an die Adresse unten.</p>
+
+<h2>So geht's</h2>
+<ul>
+  <li><strong>Steuern</strong> … Du spielst mit dem Handy quer. Dein Raumschiff fliegt ohne anzuhalten in die Tiefe des Bildschirms. Zieh den Finger irgendwo über den Bildschirm, und dein Raumschiff bewegt sich genauso weit nach oben, unten, links und rechts wie dein Finger. Dein Raumschiff schießt von allein.</li>
+  <li><strong>Visier</strong> … Der Kreis und die Raute vor deinem Raumschiff zeigen, wohin deine Schüsse fliegen. Bring sie auf die Gegner.</li>
+  <li><strong>Schild</strong> … Wenn dich eine gegnerische Kugel trifft, du mit einem Gegner zusammenstößt oder gegen das Gelände (Felsen, Wände, Säulen usw.) fliegst, sinkt dein Schild oben links um eins, und dein Raumschiff blinkt und kann kurz nicht getroffen werden. Wenn der Schild auf 0 fällt, ist das Spiel vorbei (es gibt keine Extraleben).</li>
+  <li><strong>Bombe</strong> … Tippe unten links oder unten rechts auf „BOMB“, um alle gegnerischen Kugeln in der Luft zu löschen und den Gegnern vor dir viel Schaden zuzufügen. Kurz kannst du nicht getroffen werden.</li>
+  <li><strong>Items</strong> … Besiegte Gegner lassen Items fallen, die auf dich zuschweben. Schuss-Upgrades (breitere Schüsse, dickere und stärkere Schüsse, schnellere Schüsse, Helfer, die mitschießen, Schüsse, die Gegner verfolgen, und ein durchschlagender Laser) kannst du gleichzeitig haben, wenn sie verschiedene Arten sind, und jede Art wird bis Stufe 3 stärker. Außerdem gibt es Schild +2, Bombe +1 und Schild voll. Wenn du nah herankommst, fliegen die Items von selbst zu deinem Raumschiff. Im Pausenbildschirm siehst du, was jedes Item macht.</li>
+  <li><strong>Ringe</strong> … In manchen Leveln gibt es Ringe zum Durchfliegen. Jeder Ring bringt Punkte, und wenn du mehrere hintereinander durchfliegst, gibt es einen Bonus.</li>
+  <li><strong>Bosse und Schwachpunkte</strong> … Mitten in jedem Level kommt ein Zwischenboss, am Ende ein Boss. Bei Bossen und Zwischenbossen wirken nur Schüsse, die den leuchtenden Schwachpunkt (den Kern) treffen.</li>
+  <li><strong>Level</strong> … Es gibt 5 Level (du fliegst aus dem All hinunter zur Küste, über Meer und Inseln, einen Fluss und Wald und einen Hafen, und in Level 5 stürmst du die feindliche Festung). Wenn du einen Boss besiegst, wird das nächste Level in allen Schwierigkeiten freigeschaltet, egal in welcher du ihn besiegt hast.</li>
+  <li><strong>Schwierigkeit</strong> … LEICHT (für Anfänger), NORMAL (Standard) und SCHWER (für Profis). Davon hängen unter anderem dein Schild, wie viele Bomben du am Anfang hast und Anzahl und Tempo der gegnerischen Kugeln ab.</li>
+</ul>
+<div class="note">Tippe auf den Knopf oben rechts, um zu pausieren. Das Spiel pausiert auch von selbst, wenn du zu einer anderen App wechselst.</div>
+
+<h2>Häufige Fragen</h2>
+
+<p class="q">F. Kostet das Spiel etwas?</p>
+<p class="a">A. Nein, es ist kostenlos. Es gibt keine In-App-Käufe. Oben im Hauptmenü und auf den Bildschirmen für ein geschafftes Level, ALL CLEAR und GAME OVER wird Werbung angezeigt. Während du spielst, gibt es keine Werbung.</p>
+
+<p class="q">F. Brauche ich ein Konto?</p>
+<p class="a">A. Nein. Du kannst gleich nach der Installation losspielen.</p>
+
+<p class="q">F. Kann ich nach einem GAME OVER weiterspielen?</p>
+<p class="a">A. Wähle auf dem GAME-OVER-Bildschirm „CONTINUE“ und schau ein Video bis zum Ende. Dann ist dein Schild wieder voll und du spielst an derselben Stelle weiter. Du kannst so oft weitermachen, wie du willst.
+Wenn du weitermachst, fängt deine Punktzahl wieder bei 0 an, und jedes Schuss-Upgrade sinkt um eine Stufe (hast du weniger Bomben als am Anfang, bekommst du wieder so viele wie am Anfang). Du kannst auch ohne Video „Zum Hauptmenü“ wählen.</p>
+
+<p class="q">F. Ich kann „CONTINUE“ nicht antippen.</p>
+<p class="a">A. Solange das Video nicht bereit ist, kannst du nicht darauf tippen. Prüf bitte, ob du mit dem Internet verbunden bist, warte kurz und versuch es nochmal.</p>
+
+<p class="q">F. Wann wird mein Highscore gespeichert?</p>
+<p class="a">A. Für jede Schwierigkeit wird die Punktzahl aus einem Durchgang gespeichert: wenn du ein Level schaffst, wenn das Spiel vorbei ist und wenn du im Pausenmenü „Zum Hauptmenü“ wählst.</p>
+
+<p class="q">F. Kann ich die Sprache, den Ton oder die Grafik ändern?</p>
+<p class="a">A. Ja, unter „Einstellungen“ im Hauptmenü. Als Sprache kannst du „Wie auf dem Gerät“ oder eine von 10 Sprachen wählen: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano und Bahasa Indonesia. Musik, Soundeffekte und Vibration kannst du auch ein- und ausschalten. Außerdem kannst du zwischen zwei Grafikstufen wählen (die leichte zeigt die 3D-Szenen mit weniger Details und ohne Schatten).</p>
+
+<p class="q">F. Darf ich die App mitten im Spiel schließen?</p>
+<p class="a">A. Deine Highscores, die freigeschalteten Level und die Einstellungen werden gespeichert. Das laufende Spiel wird nicht gespeichert, du fängst also wieder am Anfang des Levels an.</p>
+
+<p class="q">F. Wo werden meine Daten gespeichert? Kann ich sie auf ein neues Handy mitnehmen?</p>
+<p class="a">A. Deine Daten werden nur auf deinem Gerät gespeichert und nicht an den Entwickler gesendet.
+Wenn du die App löschst, werden auch deine Daten gelöscht. Wenn du ein neues Handy bekommst, können sie mit der Sicherung oder der Datenübertragung deines Geräts mitkommen.
+Mehr dazu steht in der <a href="eclipsewing3d-privacy.html#de">Datenschutzerklärung</a>.</p>
+
+<p class="q">F. Ich möchte das Werbe-Tracking ausschalten.</p>
+<p class="a">A. Auf dem iPhone kannst du das jederzeit unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking ändern. Du kannst alle Funktionen nutzen, auch wenn du es nicht erlaubst. Unter Android änderst du es über den Punkt für Werbung in den Einstellungen deines Geräts (der Name des Punkts ist je nach Gerät anders).
+In Europa (EWR, Vereinigtes Königreich und Schweiz) erscheint vor der Werbung der Einwilligungsbildschirm von Google. Deine Auswahl kannst du jederzeit unter „Datenschutzoptionen“ in den „Einstellungen“ der App ändern.</p>
+
+<h2>Kontakt</h2>
+<p>Wenn du ein Problem melden oder uns deine Meinung schicken willst, schreib bitte eine E-Mail an die Adresse unten. Es hilft uns, wenn du dein Gerätemodell und deine Betriebssystemversion angibst.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Entwickler: take9pippi<br>
+Zuletzt aktualisiert: 12. Dezember 2026
+</footer>
+<p class="totop"><a href="#top">↑ Sprache wählen / Languages</a></p>
+
+</section>
+
+<section id="fr" lang="fr">
+
+<h1>Aide d'ECLIPSE WING 3D</h1>
+<p>Voici la page d'aide d'ECLIPSE WING 3D, un rail shooter en 3D qui se joue avec le téléphone à l'horizontale.
+Lis d'abord cette page. Si elle ne répond pas à ta question, écris-nous à l'adresse ci-dessous.</p>
+
+<h2>Comment jouer</h2>
+<ul>
+  <li><strong>Se déplacer</strong> … Tu joues avec le téléphone à l'horizontale. Ton vaisseau vole sans s'arrêter vers le fond de l'écran. Fais glisser ton doigt n'importe où sur l'écran, et ton vaisseau se déplace vers le haut, le bas, la gauche et la droite d'autant que ton doigt. Ton vaisseau tire tout seul.</li>
+  <li><strong>Viseur</strong> … Le cercle et le losange devant ton vaisseau montrent où partent tes tirs. Place-les sur les ennemis.</li>
+  <li><strong>Bouclier</strong> … Si tu es touché par une balle ennemie, si tu heurtes un ennemi ou le décor (rochers, murs, piliers, etc.), ton bouclier en haut à gauche baisse d'un cran, et ton vaisseau clignote et ne peut pas être touché pendant un court moment. Quand le bouclier tombe à 0, la partie est finie (il n'y a pas de vies en plus).</li>
+  <li><strong>Bombe</strong> … Touche «&nbsp;BOMB&nbsp;» en bas à gauche ou en bas à droite pour effacer toutes les balles ennemies en vol et infliger de gros dégâts aux ennemis devant toi. Pendant un court moment, tu ne peux pas être touché.</li>
+  <li><strong>Objets</strong> … Les ennemis vaincus lâchent des objets qui viennent vers toi. Les améliorations de tir (tirs plus larges, tirs plus épais et plus forts, tirs plus rapides, des alliés qui tirent avec toi, tirs à tête chercheuse et laser perforant) se cumulent quand elles sont de types différents, et chaque type monte jusqu'au palier 3. Il y a aussi Bouclier +2, Bombe +1 et Bouclier plein. Quand tu t'approches, les objets viennent tout seuls vers ton vaisseau. L'écran de pause explique ce que fait chaque objet.</li>
+  <li><strong>Anneaux</strong> … Certains niveaux ont des anneaux à traverser. Chaque anneau rapporte des points, et en traverser plusieurs à la suite donne un bonus.</li>
+  <li><strong>Boss et points faibles</strong> … Un mini-boss apparaît au milieu de chaque niveau, et un boss à la fin. Les boss et les mini-boss ne subissent des dégâts que si tes tirs touchent leur point faible lumineux (le noyau).</li>
+  <li><strong>Niveaux</strong> … Il y a 5 niveaux (tu descends de l'espace jusqu'à la côte, tu survoles la mer et les îles, une rivière et une forêt, puis un port, et au niveau 5 tu attaques la forteresse ennemie). Quand tu bats un boss, le niveau suivant se débloque dans toutes les difficultés, quelle que soit celle où tu l'as battu.</li>
+  <li><strong>Difficulté</strong> … FACILE (pour les débutants), NORMAL (standard) et DIFFICILE (pour les experts). Le bouclier, le nombre de bombes au départ, ainsi que le nombre et la vitesse des balles ennemies changent, entre autres.</li>
+</ul>
+<div class="note">Touche le bouton en haut à droite pour faire une pause. Le jeu se met aussi en pause tout seul quand tu passes à une autre app.</div>
+
+<h2>Questions fréquentes</h2>
+
+<p class="q">Q. Est-ce que c'est payant&nbsp;?</p>
+<p class="a">R. C'est gratuit. Il n'y a pas d'achats intégrés. Des pubs s'affichent en haut du menu principal et des écrans de niveau terminé, ALL CLEAR et GAME OVER. Aucune pub n'apparaît pendant que tu joues.</p>
+
+<p class="q">Q. Est-ce qu'il faut un compte&nbsp;?</p>
+<p class="a">R. Non. Tu peux jouer tout de suite après l'installation.</p>
+
+<p class="q">Q. Est-ce que je peux continuer à jouer après un GAME OVER&nbsp;?</p>
+<p class="a">R. Sur l'écran GAME OVER, choisis «&nbsp;CONTINUE&nbsp;» et regarde une vidéo jusqu'au bout pour remplir ton bouclier et reprendre là où tu étais. Tu peux continuer autant de fois que tu veux.
+Quand tu continues, ton score repart de 0 et chaque amélioration de tir baisse d'un palier (si tu as moins de bombes qu'au départ, tu retrouves le nombre de départ). Tu peux aussi choisir «&nbsp;Retour au menu&nbsp;» sans regarder la vidéo.</p>
+
+<p class="q">Q. Je n'arrive pas à toucher «&nbsp;CONTINUE&nbsp;».</p>
+<p class="a">R. Tu ne peux pas le toucher tant que la vidéo n'est pas prête. Vérifie que tu es connecté à Internet, attends un peu et réessaie.</p>
+
+<p class="q">Q. Quand est-ce que mon meilleur score est enregistré&nbsp;?</p>
+<p class="a">R. Le score que tu fais en une partie est enregistré pour chaque difficulté&nbsp;: quand tu termines un niveau, quand la partie est finie, et quand tu choisis «&nbsp;Retour au menu&nbsp;» dans le menu pause.</p>
+
+<p class="q">Q. Est-ce que je peux changer la langue, le son ou les graphismes&nbsp;?</p>
+<p class="a">R. Oui, avec «&nbsp;Réglages&nbsp;» dans le menu principal. Tu peux choisir la langue entre «&nbsp;Comme l'appareil&nbsp;» et 10 langues&nbsp;: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano et Bahasa Indonesia. Tu peux aussi activer ou désactiver la musique, les effets sonores et la vibration, et choisir entre deux niveaux de qualité graphique (le niveau léger affiche les scènes en 3D avec moins de détails et sans ombres).</p>
+
+<p class="q">Q. Est-ce que je peux fermer l'app au milieu d'une partie&nbsp;?</p>
+<p class="a">R. Tes meilleurs scores, les niveaux débloqués et les réglages sont enregistrés. La partie en cours n'est pas enregistrée, donc tu recommences au début du niveau.</p>
+
+<p class="q">Q. Où sont enregistrées mes données&nbsp;? Est-ce que je peux les mettre sur un nouveau téléphone&nbsp;?</p>
+<p class="a">R. Tes données sont enregistrées seulement sur ton appareil et ne sont pas envoyées au développeur.
+Si tu supprimes l'app, tes données sont supprimées aussi. Quand tu changes de téléphone, elles peuvent être transférées grâce à la sauvegarde ou au transfert de données de ton appareil.
+Pour en savoir plus, consulte la <a href="eclipsewing3d-privacy.html#fr">Politique de confidentialité</a>.</p>
+
+<p class="q">Q. Je veux arrêter le suivi publicitaire.</p>
+<p class="a">R. Sur iPhone, tu peux le changer quand tu veux dans Réglages &gt; Confidentialité et sécurité &gt; Suivi. Tu peux utiliser toutes les fonctions même si tu ne l'autorises pas. Sur Android, change-le dans la rubrique Annonces des Paramètres de ton appareil (le nom de l'élément varie selon l'appareil).
+En Europe (EEE, Royaume-Uni et Suisse), l'écran de consentement de Google s'affiche avant les pubs. Tu peux changer ton choix quand tu veux avec «&nbsp;Options de confidentialité&nbsp;» dans les «&nbsp;Réglages&nbsp;» de l'app.</p>
+
+<h2>Contact</h2>
+<p>Pour signaler un problème ou donner ton avis, écris à l'adresse ci-dessous. Ça nous aide si tu nous indiques le modèle de ton appareil et la version de son système.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Développeur&nbsp;: take9pippi<br>
+Dernière mise à jour&nbsp;: 12 décembre 2026
+</footer>
+<p class="totop"><a href="#top">↑ Choisir la langue / Languages</a></p>
+
+</section>
+
+<section id="it" lang="it">
+
+<h1>Assistenza ECLIPSE WING 3D</h1>
+<p>Questa è la pagina di assistenza di ECLIPSE WING 3D, uno sparatutto su binari in 3D da giocare con il telefono in orizzontale.
+Leggi prima questa pagina. Se non trovi la risposta, scrivici all'indirizzo qui sotto.</p>
+
+<h2>Come si gioca</h2>
+<ul>
+  <li><strong>Muoversi</strong> … Si gioca con il telefono in orizzontale. La tua navicella vola senza fermarsi verso il fondo dello schermo. Trascina il dito in qualsiasi punto dello schermo e la navicella si sposta in alto, in basso, a sinistra e a destra tanto quanto il dito. La navicella spara da sola.</li>
+  <li><strong>Mirino</strong> … Il cerchio e il rombo davanti alla navicella mostrano dove vanno i tuoi colpi. Mettili sui nemici.</li>
+  <li><strong>Scudo</strong> … Se vieni colpito da un proiettile nemico, ti scontri con un nemico o urti il terreno (rocce, muri, colonne e così via), lo scudo in alto a sinistra scende di uno, e la navicella lampeggia e per un attimo non può essere colpita. Quando lo scudo arriva a 0, è game over (non ci sono vite extra).</li>
+  <li><strong>Bomba</strong> … Tocca "BOMB" in basso a sinistra o in basso a destra per cancellare tutti i proiettili nemici in volo e fare molti danni ai nemici davanti a te. Per un attimo non puoi essere colpito.</li>
+  <li><strong>Oggetti</strong> … I nemici sconfitti lasciano oggetti che arrivano verso di te. I potenziamenti del colpo (colpi più ampi, colpi più spessi e forti, colpi più veloci, aiutanti che sparano con te, colpi che inseguono e laser perforante) si sommano se sono di tipi diversi, e ogni tipo si potenzia fino al grado 3. Ci sono anche Scudo +2, Bomba +1 e Scudo al massimo. Quando ti avvicini, gli oggetti volano da soli verso la navicella. Nella schermata di pausa puoi vedere cosa fa ogni oggetto.</li>
+  <li><strong>Anelli</strong> … In alcuni livelli ci sono anelli da attraversare. Ogni anello dà punti, e attraversarne diversi di fila dà un bonus.</li>
+  <li><strong>Boss e punti deboli</strong> … A metà di ogni livello arriva un mini-boss, e alla fine un boss. Boss e mini-boss subiscono danni solo dai colpi che centrano il loro punto debole luminoso (il nucleo).</li>
+  <li><strong>Livelli</strong> … Ci sono 5 livelli (scendi dallo spazio fino alla costa, sorvoli il mare e le isole, un fiume e una foresta e un porto, e nel livello 5 assalti la fortezza nemica). Battendo un boss sblocchi il livello successivo a tutte le difficoltà, qualunque sia quella con cui l'hai battuto.</li>
+  <li><strong>Difficoltà</strong> … FACILE (per principianti), NORMALE (standard) e DIFFICILE (per esperti). Cambiano, tra le altre cose, lo scudo, quante bombe hai all'inizio, e il numero e la velocità dei proiettili nemici.</li>
+</ul>
+<div class="note">Tocca il pulsante in alto a destra per mettere in pausa. Il gioco si mette in pausa da solo anche quando passi a un'altra app.</div>
+
+<h2>Domande frequenti</h2>
+
+<p class="q">D. È a pagamento?</p>
+<p class="a">R. È gratis. Non ci sono acquisti in-app. In alto nel menu principale e nelle schermate di livello superato, ALL CLEAR e GAME OVER compaiono annunci. Mentre giochi non compaiono annunci.</p>
+
+<p class="q">D. Mi serve un account?</p>
+<p class="a">R. No. Puoi giocare subito dopo l'installazione.</p>
+
+<p class="q">D. Posso continuare a giocare dopo un GAME OVER?</p>
+<p class="a">R. Nella schermata di GAME OVER scegli "CONTINUE" e guarda un video fino alla fine per riempire lo scudo e ripartire da dove eri. Puoi continuare tutte le volte che vuoi.
+Quando continui, il punteggio riparte da 0 e ogni potenziamento del colpo scende di un grado (se hai meno bombe che all'inizio, torni al numero iniziale). Puoi anche scegliere "Torna al menu" senza guardare il video.</p>
+
+<p class="q">D. Non riesco a toccare "CONTINUE".</p>
+<p class="a">R. Non puoi toccarlo finché il video non è pronto. Controlla di essere connesso a internet, aspetta un attimo e riprova.</p>
+
+<p class="q">D. Quando viene salvato il record?</p>
+<p class="a">R. Per ogni difficoltà viene salvato il punteggio fatto in una partita: quando superi un livello, quando la partita finisce e quando scegli "Torna al menu" dal menu di pausa.</p>
+
+<p class="q">D. Posso cambiare la lingua, i suoni o la grafica?</p>
+<p class="a">R. Sì, da "Impostazioni" nel menu principale. Puoi scegliere la lingua tra "Come il dispositivo" e 10 lingue: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano e Bahasa Indonesia. Puoi anche attivare o disattivare musica, effetti sonori e vibrazione, e scegliere tra due livelli di qualità grafica (quello leggero mostra le scene in 3D con meno dettagli e senza ombre).</p>
+
+<p class="q">D. Posso chiudere l'app a metà partita?</p>
+<p class="a">R. I record, i livelli sbloccati e le impostazioni vengono salvati. La partita in corso non viene salvata, quindi ricominci dall'inizio del livello.</p>
+
+<p class="q">D. Dove vengono salvati i miei dati? Posso spostarli su un nuovo telefono?</p>
+<p class="a">R. I tuoi dati sono salvati solo sul tuo dispositivo e non vengono inviati allo sviluppatore.
+Se elimini l'app, si cancellano anche i dati. Quando cambi telefono, potresti portarli con te con il backup o il trasferimento dati del dispositivo.
+Per i dettagli, leggi l'<a href="eclipsewing3d-privacy.html#it">Informativa sulla privacy</a>.</p>
+
+<p class="q">D. Voglio bloccare il tracciamento pubblicitario.</p>
+<p class="a">R. Su iPhone puoi cambiarlo quando vuoi in Impostazioni &gt; Privacy e sicurezza &gt; Tracciamento. Puoi usare tutte le funzioni anche se non lo consenti. Su Android, cambialo dalla voce sugli annunci nelle Impostazioni del dispositivo (il nome della voce cambia da dispositivo a dispositivo).
+In Europa (SEE, Regno Unito e Svizzera), prima degli annunci compare la schermata di consenso di Google. Puoi cambiare la tua scelta quando vuoi dalla voce "Opzioni privacy" nelle "Impostazioni" dell'app.</p>
+
+<h2>Contatti</h2>
+<p>Per segnalare un problema o darci la tua opinione, scrivi all'indirizzo qui sotto. Ci aiuta se ci dici il modello del dispositivo e la versione del sistema operativo.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Sviluppatore: take9pippi<br>
+Ultimo aggiornamento: 12 dicembre 2026
+</footer>
+<p class="totop"><a href="#top">↑ Scegli la lingua / Languages</a></p>
+
+</section>
+
+<section id="id" lang="id">
+
+<h1>Dukungan ECLIPSE WING 3D</h1>
+<p>Ini halaman dukungan untuk ECLIPSE WING 3D, gim tembak-menembak 3D on-rails yang dimainkan dengan ponsel dalam posisi mendatar.
+Baca halaman ini dulu, ya. Kalau pertanyaanmu belum terjawab, hubungi kami di alamat di bawah.</p>
+
+<h2>Cara bermain</h2>
+<ul>
+  <li><strong>Bergerak</strong> … Mainkan dengan ponsel dalam posisi mendatar. Pesawatmu terus terbang ke arah dalam layar tanpa berhenti. Geser jari di mana saja di layar, dan pesawatmu bergerak ke atas, bawah, kiri, dan kanan sejauh jarimu bergerak. Pesawatmu menembak sendiri terus-menerus.</li>
+  <li><strong>Bidikan</strong> … Tanda lingkaran dan belah ketupat di depan pesawatmu menunjukkan arah tembakanmu. Arahkan tanda itu ke musuh.</li>
+  <li><strong>Perisai</strong> … Kalau kamu terkena peluru musuh, menabrak musuh, atau menabrak medan (batu, dinding, tiang, dan lainnya), perisai di kiri atas berkurang satu, lalu pesawatmu berkedip dan tidak bisa kena untuk sesaat. Kalau perisai habis (0), permainan berakhir (tidak ada nyawa cadangan).</li>
+  <li><strong>Bom</strong> … Ketuk "BOMB" di kiri bawah atau kanan bawah untuk menghapus semua peluru musuh yang sedang terbang dan memberi kerusakan besar pada musuh di depanmu. Untuk sesaat, kamu tidak bisa kena.</li>
+  <li><strong>Item</strong> … Musuh yang kalah menjatuhkan item yang melayang ke arahmu. Peningkatan tembakan (tembakan melebar, tembakan lebih tebal dan kuat, tembakan lebih cepat, pembantu ikut menembak, tembakan pengejar, dan laser tembus) bisa digabung kalau jenisnya berbeda, dan setiap jenis bisa naik sampai level 3. Ada juga Perisai +2, Bom +1, dan Perisai penuh. Kalau kamu mendekat, item akan datang sendiri ke pesawatmu. Di layar jeda, kamu bisa melihat penjelasan setiap item.</li>
+  <li><strong>Cincin</strong> … Di beberapa tahap ada cincin yang bisa dilewati. Setiap cincin memberi poin, dan melewati beberapa cincin berturut-turut memberi bonus.</li>
+  <li><strong>Bos dan titik lemah</strong> … Di tengah setiap tahap muncul bos tengah, dan di akhir muncul bos. Bos dan bos tengah hanya terluka oleh tembakan yang mengenai titik lemahnya yang bersinar (inti).</li>
+  <li><strong>Tahap</strong> … Ada 5 tahap (kamu turun dari luar angkasa ke pantai, melewati laut dan pulau, sungai dan hutan, serta pelabuhan, lalu di tahap 5 kamu menyerbu benteng musuh). Kalau kamu mengalahkan bos, tahap berikutnya terbuka di semua tingkat kesulitan, apa pun tingkat kesulitan yang kamu pakai saat mengalahkannya.</li>
+  <li><strong>Tingkat kesulitan</strong> … MUDAH (untuk pemula), NORMAL (standar), dan SULIT (untuk ahli). Perisai, jumlah bom di awal, serta jumlah dan kecepatan peluru musuh, dan lainnya, akan berbeda.</li>
+</ul>
+<div class="note">Ketuk tombol di kanan atas untuk jeda. Gim juga berhenti sendiri saat kamu pindah ke aplikasi lain.</div>
+
+<h2>Tanya jawab</h2>
+
+<p class="q">T. Apakah harus bayar?</p>
+<p class="a">J. Gratis. Tidak ada pembelian dalam aplikasi. Iklan ditampilkan di bagian atas layar judul, serta layar tahap selesai, ALL CLEAR, dan GAME OVER. Tidak ada iklan selama kamu bermain.</p>
+
+<p class="q">T. Apakah aku perlu akun?</p>
+<p class="a">J. Tidak. Kamu bisa langsung bermain setelah memasangnya.</p>
+
+<p class="q">T. Bisakah aku lanjut bermain setelah GAME OVER?</p>
+<p class="a">J. Di layar GAME OVER, pilih "CONTINUE" dan tonton video sampai selesai untuk mengisi penuh perisaimu dan lanjut dari tempat tadi. Kamu bisa lanjut berapa kali pun.
+Saat lanjut, skormu dihitung lagi dari 0 dan setiap peningkatan tembakan turun satu level (kalau bommu lebih sedikit dari jumlah awal, jumlahnya kembali ke jumlah awal). Kamu juga bisa memilih "Ke layar judul" tanpa menonton video.</p>
+
+<p class="q">T. Aku tidak bisa mengetuk "CONTINUE".</p>
+<p class="a">J. Tombol itu tidak bisa diketuk saat videonya belum siap. Pastikan kamu terhubung ke internet, tunggu sebentar, lalu coba lagi.</p>
+
+<p class="q">T. Kapan skor tertinggiku disimpan?</p>
+<p class="a">J. Skor yang kamu dapat dalam satu permainan disimpan untuk setiap tingkat kesulitan: saat kamu menyelesaikan tahap, saat permainan berakhir, dan saat kamu memilih "Ke layar judul" dari menu jeda.</p>
+
+<p class="q">T. Bisakah aku mengganti bahasa, suara, atau grafis?</p>
+<p class="a">J. Bisa, dari "Pengaturan" di layar judul. Pilih bahasa dari "Ikuti perangkat" dan 10 bahasa: English, にほんご, 한국어, 繁體中文, Español, Português, Deutsch, Français, Italiano, dan Bahasa Indonesia. Kamu juga bisa menyalakan atau mematikan musik, efek suara, dan getaran, serta memilih salah satu dari dua tingkat kualitas grafis (tingkat ringan menampilkan adegan 3D dengan detail lebih sedikit dan tanpa bayangan).</p>
+
+<p class="q">T. Apakah boleh menutup aplikasi di tengah permainan?</p>
+<p class="a">J. Skor tertinggi, tahap yang sudah terbuka, dan pengaturan akan disimpan. Permainan yang sedang berjalan tidak disimpan, jadi kamu mulai lagi dari awal tahap.</p>
+
+<p class="q">T. Di mana dataku disimpan? Bisakah dipindahkan ke ponsel baru?</p>
+<p class="a">J. Datamu hanya disimpan di perangkatmu dan tidak dikirim ke pengembang.
+Kalau kamu menghapus aplikasi, datamu juga ikut terhapus. Saat ganti ponsel, datamu mungkin bisa ikut pindah lewat fitur cadangan atau transfer data di perangkatmu.
+Untuk detailnya, lihat <a href="eclipsewing3d-privacy.html#id">Kebijakan Privasi</a>.</p>
+
+<p class="q">T. Aku ingin menghentikan pelacakan iklan.</p>
+<p class="a">J. Di iPhone, kamu bisa mengubahnya kapan saja di Pengaturan &gt; Privasi &amp; Keamanan &gt; Pelacakan. Semua fitur tetap bisa dipakai meskipun kamu tidak mengizinkannya. Di Android, ubah dari item iklan di Setelan perangkatmu (nama itemnya berbeda-beda tergantung perangkat).
+Di Eropa (EEA, Inggris Raya, dan Swiss), layar persetujuan Google muncul sebelum iklan. Kamu bisa mengubah pilihanmu kapan saja dari "Opsi privasi" di "Pengaturan" aplikasi.</p>
+
+<h2>Kontak</h2>
+<p>Untuk melaporkan masalah atau mengirim masukan, kirim email ke alamat di bawah. Akan sangat membantu kalau kamu memberi tahu model perangkat dan versi OS-mu.<br>
+take9pippi@gmail.com</p>
+
+<footer>
+ECLIPSE WING 3D / Pengembang: take9pippi<br>
+Terakhir diperbarui: 12 Desember 2026
+</footer>
+<p class="totop"><a href="#top">↑ Pilih bahasa / Languages</a></p>
+
+</section>
+
+<script data-goatcounter="https://take9pippi.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
